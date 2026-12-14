@@ -1,0 +1,10 @@
+#!/bin/bash -e
+
+# Turn on debugging
+set -x
+
+rm -f ~/.duckdb/cli/latest/duckdb
+rm -f ~/.local/bin/duckdb
+
+# Turn off debugging
+set +x

@@ -1,0 +1,7 @@
+#!/bin/bash -e
+
+curl https://install.duckdb.org | bash
+
+# create a symlink to another symlink
+# The ~/.local/bin/ is in the PATH by default
+ln -sf ~/.local/bin/duckdb ~/.duckdb/cli/latest/duckdb

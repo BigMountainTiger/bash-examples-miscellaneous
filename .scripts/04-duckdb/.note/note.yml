@@ -1,0 +1,25 @@
+links:
+  1: https://duckdb.org/
+  2: https://github.com/duckdb/duckdb
+  3: https://duckdb.org/docs/2.0/installation?platform=linux&environment=cli
+
+install:
+  option 1: Run the install script file
+  option 2: Manually download from GitHub or duckdb.org
+
+duckdb:
+  start: duckdb
+  exit: .exit or .quit or Ctrl+D
+
+SQL_examples:
+  example 1: |
+    SELECT 1;
+
+  example 2: |
+    CREATE TABLE if not exists test(id INTEGER);
+    INSERT INTO test VALUES (1);
+    SELECT * FROM test;
+    DROP TABLE test;
+
+  example 6: |
+    select random() r1, random() r2;
